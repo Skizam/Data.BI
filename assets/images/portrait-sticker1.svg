@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410" width="360" height="410" fill="none">
+  <defs>
+    <!-- Duotone purple-magenta gradients -->
+    <linearGradient id="skinGrad" x1="115" y1="120" x2="245" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3EA5" />
+      <stop offset="52%" stop-color="#C81DA6" />
+      <stop offset="100%" stop-color="#5B1178" />
+    </linearGradient>
+    <linearGradient id="skinShadow" x1="120" y1="220" x2="240" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A1598" />
+      <stop offset="100%" stop-color="#2D0754" />
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="90" y1="30" x2="260" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#581C9E" />
+      <stop offset="45%" stop-color="#290B63" />
+      <stop offset="100%" stop-color="#140436" />
+    </linearGradient>
+    <linearGradient id="hairHighlight" x1="120" y1="32" x2="230" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9F45FF" />
+      <stop offset="100%" stop-color="#4A148C" />
+    </linearGradient>
+    <linearGradient id="wannacryText" x1="100" y1="185" x2="260" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE047" />
+      <stop offset="55%" stop-color="#FF9E1B" />
+      <stop offset="100%" stop-color="#FF5E1A" />
+    </linearGradient>
+    <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#1B0536" opacity="0.22" />
+      <circle cx="6" cy="6" r="0.85" fill="#FF8AD4" opacity="0.16" />
+    </pattern>
+
+    <!-- Reusable silhouette path for thick white sticker border -->
+    <path id="stickerContour" d="
+      M 180 28
+      C 145 24, 118 42, 104 62
+      C 84 68, 74 88, 78 108
+      C 68 122, 71 146, 84 162
+      C 76 172, 74 188, 80 202
+      C 84 212, 92 218, 98 220
+      C 103 248, 114 274, 128 292
+      C 138 306, 142 325, 145 346
+      C 162 364, 198 364, 215 346
+      C 218 325, 222 306, 232 292
+      C 246 274, 257 248, 262 220
+      C 268 218, 276 212, 280 202
+      C 286 188, 284 172, 276 162
+      C 289 146, 292 122, 282 108
+      C 286 88, 276 68, 256 62
+      C 242 42, 215 24, 180 28 Z
+    " />
+  </defs>
+
+  <!-- Outer White Sticker Die-Cut Contour -->
+  <use href="#stickerContour" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Base Dark Backing inside Sticker -->
+  <use href="#stickerContour" fill="#170430" />
+
+  <!-- Neck & Collar Shadow -->
+  <path d="M 134 272 C 138 302, 142 326, 145 347 C 163 364, 197 364, 215 347 C 218 326, 222 302, 226 272 Z" fill="url(#skinShadow)" />
+  <path d="M 142 290 C 164 316, 196 316, 218 290 L 222 272 L 138 272 Z" fill="#2A054D" opacity="0.72" />
+
+  <!-- Ears -->
+  <ellipse cx="96" cy="202" rx="14" ry="22" transform="rotate(-10 96 202)" fill="#9E158A" />
+  <ellipse cx="264" cy="202" rx="14" ry="22" transform="rotate(10 264 202)" fill="#9E158A" />
+  <path d="M 94 192 C 89 198, 90 208, 97 212" stroke="#42085E" stroke-width="3" stroke-linecap="round" />
+  <path d="M 266 192 C 271 198, 270 208, 263 212" stroke="#42085E" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Face Base -->
+  <path d="
+    M 102 150
+    C 100 205, 114 258, 148 288
+    C 162 300, 198 300, 212 288
+    C 246 258, 260 205, 258 150
+    C 256 108, 226 88, 180 88
+    C 134 88, 104 108, 102 150 Z
+  " fill="url(#skinGrad)" />
+
+  <!-- Halftone Pop-Art Texture over Face -->
+  <path d="
+    M 102 150
+    C 100 205, 114 258, 148 288
+    C 162 300, 198 300, 212 288
+    C 246 258, 260 205, 258 150
+    C 256 108, 226 88, 180 88
+    C 134 88, 104 108, 102 150 Z
+  " fill="url(#halftone)" />
+
+  <!-- Facial Contours: Cheekbones, Nose, Lips, Jawline -->
+  <path d="M 104 192 C 110 232, 128 262, 152 280 C 166 290, 194 290, 208 280 C 232 262, 250 232, 256 192 C 242 238, 218 264, 180 268 C 142 264, 118 238, 104 192 Z" fill="#460966" opacity="0.38" />
+  <!-- Nose Bridge & Tip -->
+  <path d="M 178 196 L 173 224 C 172 229, 178 232, 184 230 C 189 229, 191 224, 189 218" stroke="#4D0A6E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 168 228 C 173 233, 187 233, 192 228" stroke="#360552" stroke-width="2.6" stroke-linecap="round" />
+  <!-- Mouth / Subtle Smile -->
+  <path d="M 157 250 C 167 257, 193 257, 203 250" stroke="#3E055A" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M 164 252 C 174 261, 188 261, 196 252" fill="#FF77C8" opacity="0.45" />
+  <!-- Chin Highlight -->
+  <ellipse cx="180" cy="274" rx="14" ry="6" fill="#FF8AD4" opacity="0.28" />
+
+  <!-- Voluminous Curly Hair Silhouette -->
+  <path d="
+    M 100 165
+    C 82 148, 72 126, 80 105
+    C 76 85, 88 66, 106 60
+    C 118 36, 148 24, 180 28
+    C 214 22, 245 36, 256 60
+    C 276 66, 286 86, 280 106
+    C 289 125, 282 150, 260 164
+    C 256 135, 244 114, 220 108
+    C 202 104, 190 112, 178 110
+    C 162 108, 146 102, 128 110
+    C 110 118, 102 140, 100 165 Z
+  " fill="url(#hairGrad)" />
+
+  <!-- Curly Hair Texture Curls -->
+  <path d="M 118 68 C 132 52, 152 54, 162 66 C 174 48, 198 48, 212 64 C 228 54, 248 64, 252 84" stroke="url(#hairHighlight)" stroke-width="8" stroke-linecap="round" opacity="0.65" />
+  <path d="M 96 106 C 102 88, 120 82, 134 92 C 148 76, 170 78, 184 90 C 202 76, 224 80, 236 94 C 250 86, 266 94, 266 114" stroke="#7A2CE0" stroke-width="6" stroke-linecap="round" opacity="0.52" />
+
+  <!-- WANNACRY Black Visor / Sunglasses -->
+  <g transform="rotate(-1.5 180 184)">
+    <!-- Visor Shadow -->
+    <path d="M 88 172 C 122 162, 238 162, 272 172 L 262 214 C 228 220, 132 220, 98 214 Z" fill="#000000" opacity="0.45" transform="translate(0 5)" />
+    <!-- Visor Frame -->
+    <path d="M 86 168 C 124 156, 236 156, 274 168 L 263 210 C 226 217, 134 217, 97 210 Z" fill="#0B0710" stroke="#2D1938" stroke-width="2.5" stroke-linejoin="round" />
+    <!-- Subtle Top Gloss Highlight -->
+    <path d="M 98 168 C 138 160, 222 160, 262 168" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.35" />
+
+    <!-- WANNACRY Graffiti / Tech Text across Lens -->
+    <text
+      x="180"
+      y="196"
+      text-anchor="middle"
+      font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif"
+      font-weight="800"
+      font-style="italic"
+      font-size="22.5"
+      letter-spacing="1.2"
+      fill="url(#wannacryText)"
+      stroke="#1A0600"
+      stroke-width="1"
+    >WANNACRY</text>
+  </g>
+</svg>

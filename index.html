@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prathamesh Lotankar — Data Analyst & BI Portfolio</title>
+  <meta name="description" content="Portfolio of Prathamesh Lotankar — Data Analyst transforming raw datasets into executive dashboards, SQL/ETL pipelines, and predictive insights." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <!-- Ambient Radial Glows -->
+  <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--mid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#top" class="brand-logo" aria-label="Data Analytics Home">DATA<span class="text-accent">.BI</span></a>
+
+      <div class="nav-desktop">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+        </ul>
+        <a href="#contact" class="btn-nav-contact">Contact</a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        aria-expanded="false"
+        aria-controls="mobileNavDrawer"
+        aria-label="Toggle navigation menu"
+      >
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#contact" class="btn-nav-contact mobile-nav-cta">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" aria-label="Hero introduction">
+      <div class="hero-stage">
+        <!-- Full-width Hot Magenta Banner Ribbon -->
+        <div class="hero-ribbon" role="presentation">
+          <div class="hero-marquee">
+            <div class="hero-marquee-track">
+              <span>Hello I Am Prathamesh Lotankar · Data Analyst</span>
+              <span aria-hidden="true">Hello I Am Prathamesh Lotankar · Data Analyst</span>
+              <span aria-hidden="true">Hello I Am Prathamesh Lotankar · Data Analyst</span>
+              <span aria-hidden="true">Hello I Am Prathamesh Lotankar · Data Analyst</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Die-cut Portrait Sticker Overlapping Ribbon -->
+        <div class="container hero-sticker-layer">
+          <div class="hero-sticker-wrap reveal-pop">
+            <img
+              src="./assets/images/portrait-sticker.png"
+              alt="Prathamesh Lotankar pop-art sticker portrait wearing WANNACRY sunglasses"
+              class="hero-sticker-img"
+              width="320"
+              height="360"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <h2 class="section-heading reveal-up">
+          <span class="text-accent">About</span> Me
+        </h2>
+
+        <div class="about-grid">
+          <!-- 2x2 Stat Cards -->
+          <div class="stats-grid reveal-up" style="--delay: 80ms;">
+            <article class="stat-card">
+              <div class="stat-value">1+</div>
+              <p class="stat-label">Years in Analytics</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-value">25+</div>
+              <p class="stat-label">Dashboards Shipped</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-value">50M+</div>
+              <p class="stat-label">Rows Modeled</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-value">99%</div>
+              <p class="stat-label">Pipeline Accuracy</p>
+            </article>
+          </div>
+
+          <!-- Bio Column -->
+          <div class="about-bio reveal-up" style="--delay: 160ms;">
+            <h3 class="about-subheading">My Name is Prathamesh Lotankar</h3>
+            <p class="about-copy">
+              Hello! As you can see, my name is Prathamesh Lotankar. As a detail-driven Data Analyst
+              working across SQL, Python, Power BI, and statistical modeling, I turn messy,
+              high-volume datasets into clear, decision-ready intelligence. From automated ETL
+              pipelines and exploratory cohort analysis to executive KPI dashboards and demand
+              forecasting, I bridge raw telemetry with business strategy—helping product and
+              operations teams spot trends early, cut waste, and move faster with confidence.
+            </p>
+            <a href="#contact" class="btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <h2 class="section-heading reveal-up">
+          My <span class="text-accent">Services</span>
+        </h2>
+
+        <div class="service-showcase reveal-up" style="--delay: 100ms;">
+          <!-- Background Visual Card -->
+          <div class="service-media-card">
+            <img
+              src="./assets/images/service-laptop.png"
+              alt="Dark studio laptop displaying glowing data analytics dashboards and KPI charts"
+              class="service-media-img"
+              id="serviceMediaImg"
+            />
+            <div class="service-media-vignette" aria-hidden="true"></div>
+          </div>
+
+          <!-- Overlapping Glassmorphic Service Card -->
+          <article class="service-glass-card" id="serviceGlassCard" aria-live="polite">
+            <div class="service-card-header">
+              <span class="service-icon-badge" id="serviceIconBadge" aria-hidden="true">
+                <i data-lucide="bar-chart-3" id="serviceLucideIcon"></i>
+              </span>
+              <h3 class="service-card-title" id="serviceTitle">BI &amp; KPI Dashboards</h3>
+            </div>
+            <p class="service-card-desc" id="serviceDesc">
+              I design interactive Power BI, Tableau, and Looker dashboards tailored to executive
+              and operational stakeholders. Every metric is backed by clean semantic models, DAX
+              measures, and intuitive drill-through views so teams can track revenue, retention,
+              and unit economics in real time without digging through spreadsheets.
+            </p>
+          </article>
+
+          <!-- Carousel Controls -->
+          <div class="service-controls">
+            <div class="service-dots" id="serviceDots" role="tablist" aria-label="Select analytics service"></div>
+            <div class="service-arrows">
+              <button
+                type="button"
+                class="carousel-btn"
+                id="prevServiceBtn"
+                aria-label="Previous service"
+              >
+                <i data-lucide="chevron-left"></i>
+              </button>
+              <button
+                type="button"
+                class="carousel-btn"
+                id="nextServiceBtn"
+                aria-label="Next service"
+              >
+                <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Project Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <h2 class="section-heading reveal-up">
+          <span class="text-accent">My</span> Projects
+        </h2>
+
+        <div class="projects-grid">
+          <button type="button" class="project-tile reveal-up" style="--delay: 40ms;" data-project-index="0">
+            <img src="./assets/images/project-1.png" alt="Revenue and Churn Telemetry Power BI case study chart" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">Power BI · SQL</span>
+              <div class="project-title-row">
+                <span class="project-title">Revenue &amp; Churn Telemetry</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="project-tile reveal-up" style="--delay: 90ms;" data-project-index="1">
+            <img src="./assets/images/project-2.png" alt="Supply Chain Latency Heatmap Python Snowflake analytics" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">Python · Snowflake</span>
+              <div class="project-title-row">
+                <span class="project-title">Supply Chain Latency</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="project-tile reveal-up" style="--delay: 140ms;" data-project-index="2">
+            <img src="./assets/images/project-3.png" alt="Customer Funnel and Cohort Retention Tableau dashboard" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">SQL · Tableau</span>
+              <div class="project-title-row">
+                <span class="project-title">Customer Funnel Cohorts</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="project-tile reveal-up" style="--delay: 190ms;" data-project-index="3">
+            <img src="./assets/images/project-4.png" alt="E-Commerce Demand Forecasting time-series model" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">Python · Prophet</span>
+              <div class="project-title-row">
+                <span class="project-title">Demand Forecasting</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="project-tile reveal-up" style="--delay: 240ms;" data-project-index="4">
+            <img src="./assets/images/project-5.png" alt="SaaS Product Usage and DAU/MAU analytics telemetry" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">BigQuery · Looker</span>
+              <div class="project-title-row">
+                <span class="project-title">SaaS Engagement Metrics</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="project-tile reveal-up" style="--delay: 290ms;" data-project-index="5">
+            <img src="./assets/images/project-6.png" alt="Real-Time Fraud Anomaly Detection scatter plot" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-category">Scikit-Learn · SQL</span>
+              <div class="project-title-row">
+                <span class="project-title">Fraud Anomaly Engine</span>
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Contact Block -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-surface reveal-up">
+          <div class="contact-info">
+            <span class="contact-eyebrow">Data Consulting &amp; Roles</span>
+            <h2 class="contact-heading">Turn Your Data Into Clear Decisions</h2>
+            <p class="contact-lead">
+              Need an executive BI dashboard, SQL data warehouse cleanup, or predictive analysis?
+              Share your stack and business goals below and let's unlock what your data is telling you.
+            </p>
+
+            <div class="contact-meta-list">
+              <a href="mailto:prathameshlotankar2@gmail.com" class="contact-meta-item">
+                <i data-lucide="mail"></i>
+                <span>prathameshlotankar2@gmail.com</span>
+              </a>
+              <div class="contact-meta-item">
+                <i data-lucide="map-pin"></i>
+                <span>Mumbai, India · Remote &amp; Hybrid</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName">Your Name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Alex Morgan"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="alex@company.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Analytics Goals &amp; Data Stack</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your KPIs, data sources (SQL, BigQuery, Excel), or timeline..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-contact-submit">
+                <span>Send Inquiry</span>
+                <i data-lucide="send"></i>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img src="" alt="" id="modalImg" />
+        </div>
+        <div class="modal-content">
+          <span class="modal-badge" id="modalCategory"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-description" id="modalDesc"></p>
+          <div class="modal-meta">
+            <div>
+              <span class="modal-meta-label">Impact</span>
+              <span class="modal-meta-value" id="modalImpact"></span>
+            </div>
+            <div>
+              <span class="modal-meta-label">Stack</span>
+              <span class="modal-meta-value" id="modalTools"></span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-modal-cta" id="modalCta">
+            <span>Request Similar Analysis</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
